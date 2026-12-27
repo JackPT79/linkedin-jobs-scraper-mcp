@@ -1,0 +1,28 @@
+{
+  "actorSpecification": 1,
+  "name": "linkedin-jobs-scraper-mcp",
+  "title": "LinkedIn Jobs Scraper & MCP Server",
+  "description": "Scrape public LinkedIn job listings and full job descriptions with zero browser bloat. Works as a fast batch Actor and a real-time Standby MCP server for AI agents.",
+  "version": "1.0",
+  "meta": {
+    "generatedBy": "Cursor"
+  },
+  "usesStandbyMode": true,
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "defaultMemoryMbytes": 512,
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 300,
+    "memoryMbytes": 512
+  },
+  "dockerfile": "./Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "webServerSchema": "./web_server_openapi.json",
+  "webServerMcpPath": "/mcp"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "linkedin-jobs-scraper-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fast, lightweight LinkedIn Jobs Scraper & Standby MCP Server for AI agents and batch data pipelines. No login, no browser overhead.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "mcp": "node src/stdio.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "apify": "^3.7.0",
+    "cheerio": "^1.0.0",
+    "undici": "^7.10.0",
+    "zod": "^3.25.0"
+  },
+  "bin": {
+    "linkedin-jobs-scraper-mcp": "./src/stdio.js"
+  }
+}

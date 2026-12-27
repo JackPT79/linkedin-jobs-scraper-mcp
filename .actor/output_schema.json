@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "LinkedIn Jobs Scraper Results",
+  "description": "Structured public LinkedIn job postings including title, company, location, posted date, URL, and optional full job description and criteria.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Job Listings Dataset",
+      "description": "Dataset containing scraped LinkedIn job records.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

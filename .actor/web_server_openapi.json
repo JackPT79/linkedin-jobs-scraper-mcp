@@ -1,0 +1,40 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "LinkedIn Jobs Scraper & MCP Server",
+    "version": "1.0.0",
+    "description": "Fast Standby HTTP + Streamable HTTP MCP server for searching public LinkedIn job postings and retrieving full job details."
+  },
+  "paths": {
+    "/": {
+      "get": {
+        "summary": "Service metadata and Apify readiness probe",
+        "responses": {
+          "200": {
+            "description": "Service status JSON or readiness probe OK"
+          }
+        }
+      }
+    },
+    "/health": {
+      "get": {
+        "summary": "Health check",
+        "responses": {
+          "200": {
+            "description": "Health status JSON"
+          }
+        }
+      }
+    },
+    "/mcp": {
+      "post": {
+        "summary": "Streamable HTTP MCP JSON-RPC 2.0 endpoint",
+        "responses": {
+          "200": {
+            "description": "JSON-RPC 2.0 response"
+          }
+        }
+      }
+    }
+  }
+}

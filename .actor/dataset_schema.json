@@ -1,0 +1,133 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "jobId": {
+        "type": "string"
+      },
+      "title": {
+        "type": "string"
+      },
+      "company": {
+        "type": "string"
+      },
+      "companyUrl": {
+        "type": "string"
+      },
+      "location": {
+        "type": "string"
+      },
+      "postedAt": {
+        "type": "string"
+      },
+      "jobUrl": {
+        "type": "string"
+      },
+      "salary": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "employmentType": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "seniorityLevel": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "jobFunction": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "industries": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "applicantsCount": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "description": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "scrapedAt": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "jobId",
+          "title",
+          "company",
+          "location",
+          "postedAt",
+          "salary",
+          "employmentType",
+          "seniorityLevel",
+          "jobUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "jobId": {
+            "label": "Job ID",
+            "format": "text"
+          },
+          "title": {
+            "label": "Title",
+            "format": "text"
+          },
+          "company": {
+            "label": "Company",
+            "format": "text"
+          },
+          "location": {
+            "label": "Location",
+            "format": "text"
+          },
+          "postedAt": {
+            "label": "Posted",
+            "format": "text"
+          },
+          "salary": {
+            "label": "Salary",
+            "format": "text"
+          },
+          "employmentType": {
+            "label": "Employment Type",
+            "format": "text"
+          },
+          "seniorityLevel": {
+            "label": "Seniority",
+            "format": "text"
+          },
+          "jobUrl": {
+            "label": "Job URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}
