@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.JackPT79/linkedin-jobs-scraper-mcp",
-  "description": "Search public LinkedIn job postings and fetch full job descriptions, salary ranges, seniority, and employment criteria via Standby MCP or batch runs.",
+  "description": "Search public LinkedIn jobs and fetch full descriptions via Standby MCP or batch runs.",
   "repository": {
     "url": "https://github.com/JackPT79/linkedin-jobs-scraper-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
