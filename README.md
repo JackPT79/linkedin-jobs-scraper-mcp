@@ -1,6 +1,8 @@
 # LinkedIn Jobs Scraper & MCP Server
 
 [![Glama MCP Server](https://glama.ai/mcp/servers/JackPT79/linkedin-jobs-scraper-mcp/badge)](https://glama.ai/mcp/servers/JackPT79/linkedin-jobs-scraper-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jackpt79-linkedin-jobs-scraper-mcp-9ddb5a36/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jackpt79-linkedin-jobs-scraper-mcp-9ddb5a36)
+
 
 Fast, lightweight **LinkedIn Jobs Scraper** and **Standby MCP Server** for AI agents, recruiting workflows, job boards, and market intelligence pipelines.
 
